@@ -1,0 +1,195 @@
+{
+  "users": [
+    {
+      "id": "u_admin",
+      "name": "Administrador XPRESS",
+      "email": "admin@xpress.com",
+      "password": "xpressadmin",
+      "role": "admin"
+    },
+    {
+      "id": "u_customer_1",
+      "name": "María López",
+      "email": "cliente@xpress.com",
+      "password": "cliente123",
+      "role": "customer"
+    }
+  ],
+  "banners": [
+    {
+      "id": "b1",
+      "title": "Pizza 2x1",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1200"
+    },
+    {
+      "id": "b2",
+      "title": "Descuento farmacia",
+      "image": "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=1200"
+    },
+    {
+      "id": "b3",
+      "title": "Promociones del día",
+      "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200"
+    }
+  ],
+  "stores": [
+    {
+      "id": "s1",
+      "name": "Pizzería Don Mario",
+      "category": "Restaurantes",
+      "description": "Pizzas artesanales y pastas",
+      "deliveryTag": "Entrega 30-40 min",
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200"
+    },
+    {
+      "id": "s2",
+      "name": "Súper Ahorro",
+      "category": "Supermercados",
+      "description": "Despensa, frutas y bebidas",
+      "deliveryTag": "Entrega 45-60 min",
+      "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200"
+    },
+    {
+      "id": "s3",
+      "name": "Farmacia Central",
+      "category": "Farmacias",
+      "description": "Medicamentos y cuidado personal",
+      "deliveryTag": "Entrega 20-30 min",
+      "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=1200"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "storeId": "s1",
+      "name": "Pizza Pepperoni",
+      "price": 199,
+      "image": "https://images.unsplash.com/photo-1594007654729-407eedc4be65?w=800"
+    },
+    {
+      "id": "p2",
+      "storeId": "s1",
+      "name": "Pizza Hawaiana",
+      "price": 209,
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800"
+    },
+    {
+      "id": "p3",
+      "storeId": "s1",
+      "name": "Lasaña",
+      "price": 169,
+      "image": "https://images.unsplash.com/photo-1619895092538-128341789043?w=800"
+    },
+    {
+      "id": "p4",
+      "storeId": "s2",
+      "name": "Leche 1L",
+      "price": 32,
+      "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?w=800"
+    },
+    {
+      "id": "p5",
+      "storeId": "s2",
+      "name": "Huevos 12pz",
+      "price": 48,
+      "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=800"
+    },
+    {
+      "id": "p6",
+      "storeId": "s2",
+      "name": "Pan Integral",
+      "price": 42,
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800"
+    },
+    {
+      "id": "p7",
+      "storeId": "s2",
+      "name": "Jugo Naranja",
+      "price": 38,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=800"
+    },
+    {
+      "id": "p8",
+      "storeId": "s3",
+      "name": "Paracetamol",
+      "price": 45,
+      "image": "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=800"
+    },
+    {
+      "id": "p9",
+      "storeId": "s3",
+      "name": "Vitamina C",
+      "price": 120,
+      "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=800"
+    },
+    {
+      "id": "p10",
+      "storeId": "s3",
+      "name": "Gel Antibacterial",
+      "price": 55,
+      "image": "https://images.unsplash.com/photo-1584483766114-2cea6facdf57?w=800"
+    }
+  ],
+  "promotions": [
+    {
+      "id": "pr1",
+      "title": "2x1 pizza",
+      "description": "En pizzas medianas",
+      "enabled": true
+    },
+    {
+      "id": "pr2",
+      "title": "20% farmacia",
+      "description": "Compras mayores a $300",
+      "enabled": true
+    },
+    {
+      "id": "pr3",
+      "title": "Envío gratis",
+      "description": "En pedidos desde $250",
+      "enabled": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "o1",
+      "userId": "u_customer_1",
+      "storeId": "s1",
+      "items": [
+        {
+          "productId": "p1",
+          "name": "Pizza Pepperoni",
+          "qty": 1,
+          "price": 199
+        }
+      ],
+      "total": 199,
+      "name": "María López",
+      "phone": "7221234567",
+      "notes": "Sin cebolla",
+      "locationLink": "https://maps.google.com/?q=19.292,-99.65",
+      "status": "Entregado",
+      "createdAt": "2026-01-15T17:00:00.000Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "storeId": "s1",
+      "orderId": "o1",
+      "userId": "u_customer_1",
+      "rating": 5,
+      "comment": "Muy rápido y rico.",
+      "date": "2026-01-15"
+    },
+    {
+      "id": "r2",
+      "storeId": "s2",
+      "orderId": null,
+      "userId": "u_customer_1",
+      "rating": 4,
+      "comment": "Buen surtido.",
+      "date": "2026-01-12"
+    }
+  ]
+}

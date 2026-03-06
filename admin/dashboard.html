@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin | XPRESS DELIVERY</title>
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <div class="admin-layout" id="admin-app">
+      <aside class="sidebar">
+        <h2>XPRESS DELIVERY</h2>
+        <nav>
+          <button class="nav-btn active" data-view="overview">Resumen</button>
+          <button class="nav-btn" data-view="stores">Tiendas</button>
+          <button class="nav-btn" data-view="products">Productos</button>
+          <button class="nav-btn" data-view="promotions">Promociones</button>
+          <button class="nav-btn" data-view="banners">Banners</button>
+          <button class="nav-btn" data-view="orders">Pedidos</button>
+          <button class="nav-btn" data-view="reviews">Reseñas</button>
+        </nav>
+        <button class="btn btn-accent" id="logout">Cerrar sesión</button>
+      </aside>
+      <main class="content">
+        <section id="overview" class="view"></section>
+        <section id="stores" class="view hidden"></section>
+        <section id="products" class="view hidden"></section>
+        <section id="promotions" class="view hidden"></section>
+        <section id="banners" class="view hidden"></section>
+        <section id="orders" class="view hidden"></section>
+        <section id="reviews" class="view hidden"></section>
+      </main>
+    </div>
+    <script src="admin.js"></script>
+  </body>
+</html>
